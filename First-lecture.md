@@ -10,13 +10,20 @@ Audio very often plays a major role in the games I work on. For example, I’ve 
 A sound designer. I’ve worked closely with many audio designers over the years, but I have very limited skills in actually creating audio. So I know Unity and programming and you know the actual sound design, so if I say something very silly regarding audio, feel free to put up a hand and correct me.
 
 ## What will happen during this course?
-Day 1:
+**Day 1:**
+
 We will learn what Unity is, how to open and create projects with it. Basics of the editor and its components. Learn how to move things around in a 3D scene and all the essential objects in a scene. Then we learn to load new projects and asset packages. And we’ll start with a bit of audio implementation if we have time.
-Day 2:
+
+**Day 2:**
+
 Audio in Unity. How it works, how we set it up. Mixers, parameters, audio zones etc. How audio is used through gameplay scripts. Showing the project bases, talking about what type of things you would like to do with them.
-Day 3:
+
+**Day 3 (next week 8.11.):**
+
 More advanced audio and scripting topics based on your wishes, working on projects.
-Day 4:
+
+**Day 4:**
+
 Finishing projects, short final lectures about game audio in general, (optional) presentations.
 
 ## General notes on the course
