@@ -1,5 +1,5 @@
 ### Part 1: Downloading a complete project from the Asset Store
-(0. You might need to make an Unity account to be able to download anything from the Asset Store)
+You might need to make an Unity account to be able to download anything from the Asset Store
 1. Either click the Asset Store tab or go directly to
 2. Find the Roll-a-ball project from the Asset Store (https://assetstore.unity.com/packages/essentials/tutorial-projects/roll-a-ball-tutorial-complete-77198)
 3. Click the big button to add it to your assets.
