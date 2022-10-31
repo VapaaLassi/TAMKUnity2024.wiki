@@ -1,7 +1,10 @@
 First off, Create a new 3D project in Unity.
 
 ![target](https://user-images.githubusercontent.com/117110618/199076448-f3fb7a2a-0c85-428e-ac23-346996b96c53.png)
-Create a scene that looks somewhat like this. Relevant things:
+
+Create a scene that looks somewhat like this.
+
+Relevant things:
 * All the objects in the scene exist and are approximately the same size and position as the picture
 * The camera angle is pretty much the same as in the picture, it can be a bit closer or farther back, but you should be able to see everything.
 * The light comes from the right side
@@ -23,7 +26,9 @@ When you are done with this, you can move on to the next part.
 4. Now press play again. Physics!
 
 **Tip**: You might need to scroll down in the inspector to find the button to add new components if there is already many components on the object.
+
 5. So, to introduce some audio to this course, find the floating cube object and add an AudioSource to it. Then add any music audio file that is over a minute long. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
+
 ![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
 
 6. Let’s press play again. You should now hear music.
