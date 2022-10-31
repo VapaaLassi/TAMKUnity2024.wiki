@@ -18,6 +18,6 @@ We can download the base of the project from here: https://github.com/gordon2012
 
 5. When you click Select Folder, it should start loading the project, and ask about updating it to a newer Unity version. Usually this would be a very dangerous thing do, and you should definitely make backups before proceeding, but this time we will just say yes.
 6. Find the scenes folder in the Project tab and open the Main scene. You should see a grassy ground, but everything else is missing. The project is broken, but no worry, we can download a package to fix that.
-7. Download the package from [LINK](https://drive.google.com/file/d/1FsludFQeT_imrgw2h6nPL4r6BzlvkuZh/view?usp=sharing)
+7. Download the package from [here](https://drive.google.com/file/d/1FsludFQeT_imrgw2h6nPL4r6BzlvkuZh/view?usp=sharing)
 8. Then find the package from your downloads folder and double-click it. It should automatically open up Unity and show a popup that has all the changes that will happen. Press OK.
 9. You should now see tractors and the barn appear. And if you press play, the scene should start moving and pressing Space will launch an animal. All of this will make a bit more sense when we move on to Exercise 4.
