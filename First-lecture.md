@@ -50,3 +50,11 @@ There’s some things you can’t be done with Unity and we will get to some of 
 * Game Maker is great for smaller 2D games and is a bit less heavy to learn compared to Unity
 * Godot is an open source direct competitor to Unity that tries to fix all of Unity’s silliest problems. It has some hype around it and a new bigger version is coming out soon. It’s still impossible to tell if it will work out or not.
 * Custom engines. If you go to massively big company, they might be using some tech they build from scratch. The implications for sound are frightening to say the least. Also, if you want to make a game, don't make a custom engine. You might make an engine, but you will probably never finish a game.
+
+# Questions for you
+* What is your background?
+* Has anyone worked with interactive media or games?
+* Has anyone used Unity before?
+* Has anyone done programming before?
+* What is the thing that most interests you about audio in games?
+* Would you be interested in a lecture like "What makes sound design for games uniquely weird and difficult?"
