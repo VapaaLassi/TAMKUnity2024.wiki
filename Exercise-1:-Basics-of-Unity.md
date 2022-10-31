@@ -21,6 +21,7 @@ When you are done with this, you can move on to the next part.
     * You can also start learning good habit already and start naming the objects in a reasonable way.
 2. When you press play, the cube should drop down.
 3. Let’s make it a bit more interesting and move the cube back and up so it’s above the big sphere in the back. Something like this:
+
 ![movedCube](https://user-images.githubusercontent.com/117110618/199078632-7816cbff-856e-4ad4-aae8-6bd6fba10e75.png)
 
 4. Now press play again. Physics!
