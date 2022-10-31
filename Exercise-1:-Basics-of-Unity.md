@@ -25,7 +25,7 @@ When you are done with this, you can move on to the next part.
 
 4. Now press play again. Physics!
 
-**Tip**: You might need to scroll down in the inspector to find the button to add new components if there is already many components on the object.
+**Tip**: You might need to scroll down in the right side of the inspector tab to find the button to add new components if there is already many components on the object.
 
 5. So, to introduce some audio to this course, find the floating cube object and add an AudioSource to it. Then add any music audio file that is over a minute long. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
