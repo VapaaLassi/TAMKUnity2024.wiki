@@ -1,0 +1,23 @@
+
+
+
+
+### Part 3: Setting up the farm scene in Unity.
+For the next exercise, we need to download a project and patch it with a Unity package. The project download is a bit out of date, but that is often the case with tutorials or even some actual projects.
+
+We can download the base of the project from here: https://github.com/gordon2012/tut-unity-barnblaster 
+
+![image](https://user-images.githubusercontent.com/117110618/199089824-e7514a6b-a7d2-4ee7-8eb2-35eb29c3f748.png)
+
+1. Click on the green Code-button and click "download ZIP". 
+2. Extract the ZIP on your computer
+3. Then click `File -> Open Project` in the Unity toolbar.
+4. Add the new project by navigating to the folder where you extracted the ZIP-file. Go into the folder until you see folders called Assets, Library, Packages etc. 
+
+![image](https://user-images.githubusercontent.com/117110618/199090713-1d9bf360-63c6-49ef-bba9-100cd97669e0.png)
+
+5. When you click Select Folder, it should start loading the project, and ask about updating it to a newer Unity version. Usually this would be a very dangerous thing do, and you should definitely make backups before proceeding, but this time we will just say yes.
+6. Find the scenes folder in the Project tab and open the Main scene. You should see a grassy ground, but everything else is missing. The project is broken, but no worry, we can download a package to fix that.
+7. Download the package from this repository, from LINK
+8. Then find the package from your downloads folder and double-click it. It should automatically open up Unity and show a popup that has all the changes that will happen. Press OK.
+9. You should now see tractors and the barn appear. And if you press play, the scene should start moving and pressing Space will launch an animal. All of this will make a bit more sense when we move on to Exercise 4.
