@@ -39,7 +39,7 @@ It’s an all-encompassing and customizable game editor that has a strong C# scr
 It is subscription-based, but the subscription only applies to users/companies that are making over 100 000$ a year, which also makes it accessible to students and hobbyists.
 
 ## Why Unity?
-It is cross-platform and compatible with Windows, Mac and Linux(?). There is a ton of resources, assets and support available for the platform, so it is a safe bet for the future.
+It is almost universally cross-platform (all the consoles, mobile, PC, Mac Linux, browser etc.) and the editor itself is compatible with Windows, Mac and Linux(?). There is a ton of resources, assets and support available for the platform, so it still feels like a safe bet for the future.
 ## Why not Unity?
 * Unity is old and a bit clumsy, and while it is so customizable that many of the problems can be fixed, it is definitely starting to show its age.
 There’s some things you can’t be done with Unity and we will get to some of those during this course
