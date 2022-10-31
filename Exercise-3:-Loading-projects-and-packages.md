@@ -1,6 +1,17 @@
+### Part 1: Downloading a complete project from the Asset Store
+(0. You might need to make an Unity account to be able to download anything from the Asset Store)
+1. Either click the Asset Store tab or go directly to
+2. Find the Roll-a-ball project from the Asset Store (https://assetstore.unity.com/packages/essentials/tutorial-projects/roll-a-ball-tutorial-complete-77198)
+3. Click the big button to add it to your assets.
+4. Create a new Unity project
+5. Open up up Package manager from `Window - Package Manager`
+6. Choose `My Assets` from the dropdown menu
+7. Find Roll-a-ball from the list and download/import it.
+8. Press play and make sure that you can control the game with arrow keys.
 
-
-
+### Part 2: Downloading assets to an existing project
+1. Don't make a new project, keep the roll-a-ball scene open.
+2. Download new sound assets from the Asset Store and listen to them through the Project window to see what you got.
 
 ### Part 3: Setting up the farm scene in Unity.
 For the next exercise, we need to download a project and patch it with a Unity package. The project download is a bit out of date, but that is often the case with tutorials or even some actual projects.
