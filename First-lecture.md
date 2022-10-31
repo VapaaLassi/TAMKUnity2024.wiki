@@ -12,7 +12,7 @@ A sound designer. I’ve worked closely with many audio designers over the years
 ## What will happen during this course?
 **Day 1:**
 
-We will learn what Unity is, how to open and create projects with it. Basics of the editor and its components. Learn how to move things around in a 3D scene and all the essential objects in a scene. Then we learn to load new projects and asset packages. And we’ll start with a bit of audio implementation if we have time.
+We will learn what Unity is and how to create projects with it. Basics of the editor and its components. Learning how to move things around in a 3D scene and all the tools needed to do that. Then we learn to load new projects and asset packages. And we’ll start with a bit of audio implementation if we have time.
 
 **Day 2:**
 
