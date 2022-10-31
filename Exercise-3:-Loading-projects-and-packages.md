@@ -12,6 +12,21 @@ You might need to make an Unity account to be able to download anything from the
 ### Part 2: Downloading assets to an existing project
 1. Don't make a new project, keep the roll-a-ball scene open.
 2. Download new sound assets from the Asset Store and listen to them through the Project window to see what you got.
+Examples:
+
+https://assetstore.unity.com/packages/audio/music/8bit-music-062022-225623
+
+https://assetstore.unity.com/packages/audio/music/orchestral/free-fantasy-adventure-music-pack-118684
+
+https://assetstore.unity.com/packages/audio/ambient/sci-fi/sci-fi-ambiances-234344
+
+https://assetstore.unity.com/packages/audio/sound-fx/free-sound-effects-pack-155776
+
+https://assetstore.unity.com/packages/audio/sound-fx/rpg-essentials-sound-effects-free-227708
+
+https://assetstore.unity.com/packages/audio/sound-fx/shooting-sound-177096
+
+https://assetstore.unity.com/packages/audio/sound-fx/free-casual-game-sfx-pack-54116#content
 
 ### Part 3: Setting up the farm scene in Unity.
 For exercise 4, we need to download a project and patch it with a Unity package. The project download is a bit out of date, but that is often the case with tutorials or even some actual projects.
