@@ -22,7 +22,7 @@ When you are done with this, you can move on to the next part.
 2. When you press play, the cube should drop down.
 3. Let’s make it a bit more interesting and move the cube back and up so it’s above the big sphere in the back. Something like this:
 
-![movedCube](https://user-images.githubusercontent.com/117110618/199078632-7816cbff-856e-4ad4-aae8-6bd6fba10e75.png)
+    ![movedCube](https://user-images.githubusercontent.com/117110618/199078632-7816cbff-856e-4ad4-aae8-6bd6fba10e75.png)
 
 4. Now press play again. Physics!
 
@@ -30,7 +30,7 @@ When you are done with this, you can move on to the next part.
 
 5. So, to introduce some audio to this course, find the floating cube object and add an AudioSource to it. Then add any music audio file that is over a minute long. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
-![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
+    ![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
 
 6. Let’s press play again. You should now hear music.
 7. Now, let’s stay in the play mode and do something stupid. While the game is still running, change over to the scene tab. Find the floor/plane in the scene and turn off the collider, by clicking the little toggle box in the collider component. 
