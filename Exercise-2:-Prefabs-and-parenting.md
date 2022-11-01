@@ -24,7 +24,9 @@ Now, let's forget about the cube for a while and let’s talk a bit about parent
 Objects can be children or parents of objects, or both. This is important both for organizing the scene, as well as functionality. When you move a parent, everything “inside” it also moves. It’s also significantly easier to communicate between objects that have parents or children. We will get to that when we get to scripting.
 
 7. So let's actually build a robot! It should look something like this.
-![image](https://user-images.githubusercontent.com/117110618/199179935-92904429-e351-4234-98c4-8d7e0f2dc3fd.png)
+
+    ![image](https://user-images.githubusercontent.com/117110618/199179935-92904429-e351-4234-98c4-8d7e0f2dc3fd.png)
+
 8. Start by creating an empty game object.
 9. Then start adding cubes as children to that game object to build the robot. Make sure that the cubes *don't* have a rigidbody, but make sure they have a collider.
 10. When your robot is finished. You can pick the Empty object from the Hierarchy, which you should probably name "Robot", and try moving it around. Now all of the cubes should move with the robot.
