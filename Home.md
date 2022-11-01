@@ -8,4 +8,4 @@ Here are [the basics of Unity slides](https://github.com/VapaaLassi/TAMKUnity202
 
 
 
-**You should install Visual Studio Community while installing Unity, also more information about installing Unity on the [[Installing Unity]] page**
+**You should install Visual Studio Community while installing Unity, also more information about installing Unity on the [[About Installing Unity]] page**
