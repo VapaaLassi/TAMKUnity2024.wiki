@@ -1,4 +1,4 @@
-Prefabs make making games possible, they are one of the most important aspects of Unity. If we think about what we have made this far, we only know how to copy existing objects. So if in the last scene, if we wanted to have 5 cubes, but later on would want to change all the cubes into balls, we’d be in trouble and very annoyed as we would one by one change them into something else.
+Prefabs make making games possible, they are one of the most important parts of Unity. If we think about what we have made this far, we only know how to copy existing objects. So if in the last scene, if we wanted to have 5 cubes, but later on would want to change all the cubes into balls, we’d be in trouble and very annoyed as we would one by one change them into something else.
 
 So instead we are going to use prefabs. The word is a bit strange, but what it essentially means is a blueprint of an object. So instead of a cube, we place a blueprint of a cube. Then when the game starts, all the blueprint are replaced with whatever the blueprint tells them to be. 
 
@@ -24,5 +24,11 @@ Now, let's forget about the cube for a while and let’s talk a bit about parent
 Parenting also gets pretty funky, if we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
 
 Objects can be children or parents of objects, or both. This is important both for organizing the scene, as well as functionality. When you move a parent, everything “inside” it also moves. It’s also significantly easier to communicate between objects that have parents or children. We will get to that when we get to scripting.
+
+7. So let's actually build a robot! It should look something like this.
+![image](https://user-images.githubusercontent.com/117110618/199179935-92904429-e351-4234-98c4-8d7e0f2dc3fd.png)
+8. Start by creating an empty game object.
+9. Then start adding cubes as children to that game object to build the robot. Make sure that the cubes *don't* have a rigidbody, but make sure they have a collider.
+
 
 Then, as a sidenote, there are also nested prefabs, which combines the ideas of prefabs and parenting. We don’t need them right now, as the thinking around them can get pretty complex, but it’s good to understand that they exist. We’ll make one example of this to show that it’s possible, but it’s not expected to use them, just know that it might be something you encounter in a project.
