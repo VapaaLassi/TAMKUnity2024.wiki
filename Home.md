@@ -4,4 +4,4 @@ Here will be all the relevant information on the course as well as instructions 
 
 Use the sidebar to navigate between exercises and lectures.
 
-Here is [the basics of Unity slides](https://github.com/VapaaLassi/TAMKUnity2022/blob/main/Basics%20of%20Unity.pdf). 
+Here are [the basics of Unity slides](https://github.com/VapaaLassi/TAMKUnity2022/blob/main/Basics%20of%20Unity.pdf). 
