@@ -14,9 +14,11 @@ Relevant things:
 
 When you are done, press play. Then go to the game view tab and you’ll see if the camera position is correct.
 
-**Tip**: Any changes you make while in play mode are temporary. There will be many many times where something you worked on for half an hour will just instantly disappear. Might be worth it to go to the options to add a color tint to the editor while in play mode to save a lot of unnecessary repeated work.
+**Tip**: Any changes you make while in play mode are temporary. There will be many many times where something you worked on for half an hour will just instantly disappear. Might be worth it to go to the options to add a color tint to the editor while in play mode to save a lot of unnecessary repeated work. It's under `Edit -> Preferences` in the top menu. 
 
-When you are done with this, you can move on to the next part.
+![tint](https://user-images.githubusercontent.com/117110618/199311534-2dfb0864-14f0-4931-abc2-a068747517d2.PNG)
+
+When you are done with the placement of all the objects, you can move on to the next part.
 1. Add a Rigidbody to the floating cube. (remember to go back to the scene view, so you can see which object is selected)
     * You can also start learning good habit already and start naming the objects in a reasonable way.
 2. When you press play, the cube should drop down.
