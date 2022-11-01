@@ -1,0 +1,28 @@
+Prefabs make making games possible, they are one of the most important aspects of Unity. If we think about what we have made this far, we only know how to copy existing objects. So if in the last scene, if we wanted to have 5 cubes, but later on would want to change all the cubes into balls, we’d be in trouble and very annoyed as we would one by one change them into something else.
+
+So instead we are going to use prefabs. The word is a bit strange, but what it essentially means is a blueprint of an object. So instead of a cube, we place a blueprint of a cube. Then when the game starts, all the blueprint are replaced with whatever the blueprint tells them to be. 
+
+Another way to think about them could be an e-book or these instructions. Everyone downloads a copy of it onto their device. If there is a typo in the text, it can be fixed and the updated version will automatically be updated on every device when it refreshes. This also means that we can go and modify a prefab and all the changes we make there are automatically updated to any instances of that prefab. 
+
+
+1. So let’s expand our old scene or start a new one. Let’s create a cube. Then let’s drag the cube from the Hierarchy tab into the Project part of the window, which is the easiest way to create a prefab. The name of the cube should turn blue in the Hierarchy tab.
+2. Now we can add 4 more of these cubes either by pressing Ctrl+D or by dragging cubes from the Project window into the Hierarchy. Let’s move one around the scene and see what happens. After we move them, we notice that the position values in the Transform are now highlighted and bolded.
+
+    ![image](https://user-images.githubusercontent.com/117110618/199177401-61937498-2f65-4488-a39d-785e954c392b.png)
+
+3. Then we can for example scale the cube larger or smaller and see that only the object we are changing changes. If we click on the "Overrides" dropdown next to the object, we can apply the changes and see all the copied cubes transform to the same size. We can press Ctrl+Z to undo that change.
+
+4. A better way to do this, and a better way to understand where we are in the system is to open the prefab in edit mode. There is a very small arrow on the object you can click to get into Prefab editing mode.
+    
+    ![image](https://user-images.githubusercontent.com/117110618/199177745-cbdeedbc-fc7c-4970-b8c7-c1c603a54353.png)
+
+5. Now in edit mode, any changes we make to the cube will automatically be applied. So let’s add physics to the cube (by adding a Rigidbody component), then go back to the scene and see what happens. 
+6. All the cubes should now fall down
+
+Now, let's forget about the cube for a while and let’s talk a bit about parenting. If we want to build something bigger than one object, like if we want to build a robot that moves and has a more complicated collision system, we can’t really do that with one single object. So, to help with that, we can create collections of objects with hierarchy, which is basically placing objects inside (or under) other objects.
+
+Parenting also gets pretty funky, if we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
+
+Objects can be children or parents of objects, or both. This is important both for organizing the scene, as well as functionality. When you move a parent, everything “inside” it also moves. It’s also significantly easier to communicate between objects that have parents or children. We will get to that when we get to scripting.
+
+Then, as a sidenote, there are also nested prefabs, which combines the ideas of prefabs and parenting. We don’t need them right now, as the thinking around them can get pretty complex, but it’s good to understand that they exist. We’ll make one example of this to show that it’s possible, but it’s not expected to use them, just know that it might be something you encounter in a project.
