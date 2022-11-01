@@ -21,14 +21,20 @@ Another way to think about them could be an e-book or these instructions. Everyo
 
 Now, let's forget about the cube for a while and let’s talk a bit about parenting. If we want to build something bigger than one object, like if we want to build a robot that moves and has a more complicated collision system, we can’t really do that with one single object. So, to help with that, we can create collections of objects with hierarchy, which is basically placing objects inside (or under) other objects.
 
-Parenting also gets pretty funky, if we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
-
 Objects can be children or parents of objects, or both. This is important both for organizing the scene, as well as functionality. When you move a parent, everything “inside” it also moves. It’s also significantly easier to communicate between objects that have parents or children. We will get to that when we get to scripting.
 
 7. So let's actually build a robot! It should look something like this.
 ![image](https://user-images.githubusercontent.com/117110618/199179935-92904429-e351-4234-98c4-8d7e0f2dc3fd.png)
 8. Start by creating an empty game object.
 9. Then start adding cubes as children to that game object to build the robot. Make sure that the cubes *don't* have a rigidbody, but make sure they have a collider.
+10. When your robot is finished. You can pick the Empty object from the Hierarchy, which you should probably name "Robot", and try moving it around. Now all of the cubes should move with the robot.
+11. Then, add a rigidbody to the Robot object, and maybe rotate a bit forwards, so it will wobble or fall over.
+12. Press play and all the cubes in the robot should move as one.
+
+Parenting can also get a bit funky, if we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
+
+13. So let's grab one of the cubes inside the robot and move it somewhere, so that it's completely deattached from the robot. Then pick Robot from the Hierarchy and move it around. The disconnected cube should also move. Spooky.
 
 
-Then, as a sidenote, there are also nested prefabs, which combines the ideas of prefabs and parenting. We don’t need them right now, as the thinking around them can get pretty complex, but it’s good to understand that they exist. We’ll make one example of this to show that it’s possible, but it’s not expected to use them, just know that it might be something you encounter in a project.
+
+Then, as a sidenote, there are also nested prefabs, which means prefabs within prefabs which combines the ideas of prefabs and parenting. We don’t need them right now, as the thinking around them can get pretty complex, but it’s good to understand that they exist. We’ll make one example of this to show that it’s possible, but it’s not expected to use them, just know that it might be something you encounter in a project.
