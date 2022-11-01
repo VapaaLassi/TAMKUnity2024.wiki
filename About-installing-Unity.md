@@ -1,9 +1,8 @@
 Few notes:
 
 The unity download page: https://unity.com/download will make you download Unity Hub.
-Install the latest recommended version from the "Installs"-tab, currently it's likely going to be the 2021 LTS release.
+Install the latest recommended version from the "Installs"-tab in Unity Hub, currently it's likely going to be the 2021 LTS release.
 
-**Also, not mentioned in the class!**
-
+**Also, this was not mentioned in the class!:**
 ### **Install Visual Studio Community (any version that the editor installation recommends)**
 That could help you a lot while programming.
