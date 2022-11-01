@@ -19,7 +19,7 @@ Another way to think about them could be an e-book or these instructions. Everyo
 5. Now in edit mode, any changes we make to the cube will automatically be applied. So let’s add physics to the cube (by adding a Rigidbody component), then go back to the scene and see what happens. 
 6. All the cubes should now fall down
 
-Now, let's forget about the cube for a while and let’s talk a bit about parenting. If we want to build something bigger than one object, like if we want to build a robot that moves and has a more complicated collision system, we can’t really do that with one single object. So, to help with that, we can create collections of objects with hierarchy, which is basically placing objects inside (or under) other objects.
+Now, let's forget about the cube for a while and let’s talk a bit about parenting. If we want to build something bigger than one object, like if we want to build a robot that moves and has a more complicated collision system, we can’t really do that with one single object. So, to help with that, we can create collections of objects with hierarchy, which is basically placing objects "inside" (or under) other objects.
 
 Objects can be children or parents of objects, or both. This is important both for organizing the scene, as well as functionality. When you move a parent, everything “inside” it also moves. It’s also significantly easier to communicate between objects that have parents or children. We will get to that when we get to scripting.
 
