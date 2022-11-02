@@ -13,9 +13,14 @@ First up, let’s make it so that pressing a button makes a sound, already very 
 ![image](https://user-images.githubusercontent.com/117110618/199428979-2efcec38-f44f-45e7-ad33-92a457988a36.png)
 
 2. Modify this code so that instead of Space, a sound is played when the player presses some letter on the keyboard.
-3. then make it so there’s two different sounds you can make. (Actually tricky as one can just play the sound from the audio source and the other needs to be a oneshot with a parameter reference.)
+3. Then make it so there’s two different sounds you can make. For this we will need a parameter. So between PlayerSounds and Start, we should add a slot for an AudioClip.
+ 
+![image](https://user-images.githubusercontent.com/117110618/199431159-aac37a0d-4813-4118-ba36-3764ef8de0c6.png)
 
-Then let’s make something a bit more complicated and think about it a bit more. Let’s make a sound when something hits something else. 
+4. Now if you open the editor, you should see a slot for an Audio Clip in the PlayerSounds component. Add something there. 
+5. Then copy the code for playing a sound when pressing space, but instead of using just `Play()`, change it to `PlayOneShot(otherclip)`, also change which key makes the sound play. Now you should be able to play different sounds when you press different buttons.
+
+6. Next up let's learn how to use Unity's existing functions to play sounds. Let’s make a sound when something hits something else. 
 
 First let’s make it so when this object hits anything, it makes a sound.
 
