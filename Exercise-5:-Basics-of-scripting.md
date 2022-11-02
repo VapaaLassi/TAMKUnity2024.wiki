@@ -19,6 +19,8 @@ Then let’s make something a bit more complicated and think about it a bit more
 
 First let’s make it so when this object hits anything, it makes a sound.
 
+Difference between OnCollision and OnCollisionEnter
+
 Tags? Probably.
 Let’s learn about the difference between triggers and colliders and make sounds for both.
 
