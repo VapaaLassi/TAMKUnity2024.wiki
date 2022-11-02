@@ -22,11 +22,13 @@ First up, let’s make it so that pressing a button makes a sound, already very 
 
 6. Next up let's learn how to use Unity's existing functions to play sounds. Let’s make a sound when something hits something else. 
 
-First let’s make it so when this object hits anything, it makes a sound.
+The following function will make the attached AudioSource play a sound. And it will make sound when it collides _with anything new._ Which is probably not exactly what we usually want.
+![image](https://user-images.githubusercontent.com/117110618/199465817-45d72be6-4de7-4a42-9c06-2a43828b2d2b.png)
 
-Difference between OnCollision and OnCollisionEnter
+There's three different versions of OnCollision. They are OnCollisionEnter, OnCollisionStay and OnCollisionExit.
 
-Tags? Probably.
+If we want the sound only to happen when it hits a specific type of object, we can use tags to make that happen. 
+
 Let’s learn about the difference between triggers and colliders and make sounds for both.
 
 Let’s make a thing where a song starts playing when you enter a trigger and stops when you exit it.
