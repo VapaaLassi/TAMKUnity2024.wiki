@@ -1,0 +1,22 @@
+Let’s start programming. This will be lots of “copy some code, then modify it slightly”. But the good thing is that it is already “real” programming, that’s what I do all the time. You don’t have to understand all of it, but try to understand some of it.
+
+So, to massively simplify programming, it's like working with a trained dog. There's specific commands the dog knows and when you say them correctly the dog will do what you expect. The problem is that you don't speak the language the commands are in. So you will have to be way too precise with everything to make sure the dog understands what you are trying to say. The smallest error means that the dog won't do anything.
+
+You can also teach the dogs new commands, but thankfully that's a lot faster with computers.
+
+First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's expand on the Roll-A-Ball base project from before, you can try to open it up again, or create a new project and import it again.
+
+1. You should add a new script from the New component-button to the Player object. You can call it PlayerSounds.
+
+Code here. Then make it so uses a different key, then make it so there’s two different sounds you can make. (Actually tricky as one can just play the sound from the audio source and the other needs to be a oneshot with a parameter reference.)
+
+Then let’s make something a bit more complicated and think about it a bit more. Let’s make a sound when something hits something else. 
+
+First let’s make it so when this object hits anything, it makes a sound.
+
+Tags? Probably.
+Let’s learn about the difference between triggers and colliders and make sounds for both.
+
+Let’s make a thing where a song starts playing when you enter a trigger and stops when you exit it.
+
+Finally let’s make audio play based on some criteria in the game, like how many points you have.
