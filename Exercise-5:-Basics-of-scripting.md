@@ -4,11 +4,16 @@ So, to massively simplify programming, it's like working with a trained dog. The
 
 You can also teach the dogs new commands, but thankfully that's a lot faster with computers.
 
-First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's expand on the Roll-A-Ball base project from before, you can try to open it up again, or create a new project and import it again.
 
-1. You should add a new script from the New component-button to the Player object. You can call it PlayerSounds.
 
-Code here. Then make it so uses a different key, then make it so there’s two different sounds you can make. (Actually tricky as one can just play the sound from the audio source and the other needs to be a oneshot with a parameter reference.)
+First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's expand on the Roll-A-Ball base project from before, you can try to find it and open it up again, or create a new project and import it again.
+
+1. You should add a new script from the New Component-button to the Player object. You can call it PlayerSounds. Also, add a Audio Source to it and add any AudioClip sound effect to it.
+
+![image](https://user-images.githubusercontent.com/117110618/199428979-2efcec38-f44f-45e7-ad33-92a457988a36.png)
+
+2. Modify this code so that instead of Space, a sound is played when the player presses some letter on the keyboard.
+3. then make it so there’s two different sounds you can make. (Actually tricky as one can just play the sound from the audio source and the other needs to be a oneshot with a parameter reference.)
 
 Then let’s make something a bit more complicated and think about it a bit more. Let’s make a sound when something hits something else. 
 
