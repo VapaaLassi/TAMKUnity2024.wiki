@@ -32,11 +32,11 @@ Objects can be children or parents of objects, or both. This is important both f
 10. When your robot is finished. You can pick the Empty object from the Hierarchy, which you should probably name "Robot", and try moving it around. Now all of the cubes should move with the robot.
 11. Then, add a rigidbody to the Robot object, and maybe rotate a bit forwards, so it will wobble or fall over.
 12. Press play and all the cubes in the robot should move as one.
+13. Finally, drag the robot object from the Hierarchy to the Project window to make a prefab out of the robot as well. You can now make many robots by dragging the prefab from the Project window to the Hierarchy. Feel free to do that as many times as you like.
 
-Parenting can also get a bit funky, if we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
+Parenting can also get a bit funky. If we pick up a children of one object, we can move it wherever we want, BUT if we then move the parent object 5 units to the left, the child object will also do that, even though it’s not physically connected anymore.
 
-13. So let's grab one of the cubes inside the robot and move it somewhere, so that it's completely deattached from the robot. Then pick Robot from the Hierarchy and move it around. The disconnected cube should also move. Spooky.
-
+14. So let's grab one of the cubes inside the robot and move it somewhere, so that it's completely detached from the robot. Then pick the Robot from the Hierarchy and move it around. The disconnected cube should also move. Spooky.
 
 
 Then, as a sidenote, there are also nested prefabs, which means prefabs within prefabs which combines the ideas of prefabs and parenting. We don’t need them right now, as the thinking around them can get pretty complex, but it’s good to understand that they exist. We’ll make one example of this to show that it’s possible, but it’s not expected to use them, just know that it might be something you encounter in a project.
