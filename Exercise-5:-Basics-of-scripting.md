@@ -40,6 +40,20 @@ Note that unlike in OnCollisionEnter, the type of object in the brackets is **_C
 11. Now, let’s make a thing where a song starts playing when you enter a trigger, so add a piece of music to an AudioSource in the new MusicTrigger cube and then add the `OnTriggerEnter`-function in a new script called PlayMusicOnTrigger, for example. Remember to turn off **Play on Awake** on the new audio source and instead, play the music from the script. Try it out.
 12. Then let's make it so the music pauses when you exit the cube. So in your new object add an AudioSource with any piece of music attached to it. There is function called `Pause()` for AudioSources, use that to make it so that the music starts playing when you move inside the new cube and pauses when you go out of it. 
 
-If we want the sound only to happen when it hits a specific type of object, we can use tags to make that happen. 
+Finally let’s make the audio change based on something changing in the game. There's a few things are needed to make this happen. This far we've always done `GetComponent<AudioSource>().Play();` to play a sound. This is not very elegant, every time we want to play a sound, we ask the game object for an AudioSource and tell it to play. We can make this better and also make a few new things possible. When we added a second sound to a button at the beginning of the exercise, we added an AudioClip as a parameter and added a new audioclip in the Unity Editor. We can do the same with an AudioSource. 
 
-Finally let’s make audio play based on some criteria in the game, like how many points you have.
+13. Add `public AudioSource collisionSound` and save the script, we should see in the editor that an AudioSource parameter has been added.
+
+![image](https://user-images.githubusercontent.com/117110618/200492457-c11b6b9e-49ee-4a72-b691-23465a94fb2e.png)
+
+14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
+
+This also makes it possible to change the clip that plays on collision for example. The PlayerController-script is counting collisions so we can for example change the collision sound after 5 collisions.
+
+We can use an `if`-statement to do this. So, for this example add `if(collisions > 4)` to the `Update()`-function.
+
+![image](https://user-images.githubusercontent.com/117110618/200494416-9a5fd93b-88ae-4d22-9555-5efb5de2e8c6.png)
+
+
+
+
