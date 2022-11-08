@@ -50,10 +50,11 @@ Finally let’s make the audio change based on something changing in the game. T
 
 This also makes it possible to change the clip that plays on collision for example. The PlayerController-script is counting collisions so we can for example change the collision sound after 5 collisions.
 
-We can use an `if`-statement to do this. So, for this example add `if(collisions > 4)` to the `Update()`-function.
+15. We can use an `if`-statement to do this. So, for this example add `if(collisions > 4)` to the `Update()`-function.
 
 ![image](https://user-images.githubusercontent.com/117110618/200494416-9a5fd93b-88ae-4d22-9555-5efb5de2e8c6.png)
 
-
+16. Then within the {}-brackets of that `if`-statement, change the clip of the collisionSound-AudioSource, with `audioSource.clip = yourClip`. (yourClip is just a placeholder for some new clip you add to the script)
+17. Now, after 4 collisions the collision sound should change to your new sound. 
 
 
