@@ -5,7 +5,7 @@ So, to massively simplify programming, it's like working with a trained dog. The
 
 First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's start a new project and [install this unity package](https://github.com/VapaaLassi/TAMKUnity2022/raw/main/PlayerController.unitypackage) to it.
 
-1. You should add a new script from the New Component-button to the Player object. You can call it PlayerSounds. Also, add a Audio Source to it and add any AudioClip sound effect to it.
+1. You should add a new script from the New Component-button to the Player object. You can call it PlayerSounds. Also, add an Audio Source to the object and add any AudioClip sound effect to it.
 
 ![image](https://user-images.githubusercontent.com/117110618/199428979-2efcec38-f44f-45e7-ad33-92a457988a36.png)
 
