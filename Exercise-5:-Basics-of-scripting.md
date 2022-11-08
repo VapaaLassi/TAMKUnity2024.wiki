@@ -1,12 +1,9 @@
 Let’s start programming. This will be lots of “copy some code, then modify it slightly”. But the good thing is that it is already “real” programming, that’s what I do all the time. You don’t have to understand all of it, but try to understand some of it.
 
-So, to massively simplify programming, it's like working with a trained dog. There's specific commands the dog knows and when you say them correctly the dog will do what you expect. The problem is that you don't speak the language the commands are in. So you will have to be way too precise with everything to make sure the dog understands what you are trying to say. The smallest error means that the dog won't do anything.
-
-You can also teach the dogs new commands, but thankfully that's a lot faster with computers.
+So, to massively simplify programming, it's like working with a trained dog. There's specific commands the dog knows and when you say them correctly the dog will do what you expect. The problem is that you don't speak the language the commands are in. So you will have to be way too precise with every letter to make sure the computer understands what you are trying to say. The smallest error means that the computer won't do anything or throws out a red error message. So that means all capital letters, ()- and {}-symbols and so forth need to be exactly correct for anything to work.
 
 
-
-First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's expand on the Roll-A-Ball base project from before, you can try to find it and open it up again, or create a new project and import it again.
+First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's start a new project and install this unity package to it.
 
 1. You should add a new script from the New Component-button to the Player object. You can call it PlayerSounds. Also, add a Audio Source to it and add any AudioClip sound effect to it.
 
@@ -17,20 +14,32 @@ First up, let’s make it so that pressing a button makes a sound, already very 
  
 ![image](https://user-images.githubusercontent.com/117110618/199431159-aac37a0d-4813-4118-ba36-3764ef8de0c6.png)
 
-4. Now if you open the editor, you should see a slot for an Audio Clip in the PlayerSounds component. Add something there. 
-5. Then copy the code for playing a sound when pressing space, but instead of using just `Play()`, change it to `PlayOneShot(otherclip)`, also change which key makes the sound play. Now you should be able to play different sounds when you press different buttons.
+4. Now if you open the editor, you should see a slot for an Audio Clip in the PlayerSounds component, which is called otherSound. Add something there. 
+5. Then copy the code for playing a sound when pressing a button, but instead of using just `Play()`, change it to `PlayOneShot(otherclip)`, also change which key makes the sound play. Now you should be able to play two different sounds when you press different buttons.
 
-6. Next up let's learn how to use Unity's existing functions to play sounds. Let’s make a sound when something hits something else. 
+Next up let's learn how to use Unity's existing functions to play sounds. Let’s make a sound when something hits something else. 
 
-The following function will make the attached AudioSource play a sound. And it will make sound when it collides _with anything new._ Which is probably not exactly what we usually want.
+The following function will make the attached AudioSource play a sound. And it will make sound when it collides _with anything._ Which isn't usually that useful, but works fine right now.
+
 ![image](https://user-images.githubusercontent.com/117110618/199465817-45d72be6-4de7-4a42-9c06-2a43828b2d2b.png)
 
-There's three different versions of OnCollision. They are OnCollisionEnter, OnCollisionStay and OnCollisionExit.
+7. So, add that function to the PlayerSounds script and test it out. You should hear a sound when the game starts as the cube drops down.
+8. Create an object you can move into and make sure you hear a sound when you bump into it.
+9. Then create a new object (with a distinct shape) and add a new script object to it (for example, MakeSoundOnHit) and make it work so that whenever anything hits that object, it makes a different sound than the player object. Test that it works.
+
+Often sounds are not just associated with physical objects, so for that we have triggers. Triggers are essentially invisible zones that know when something enters them. There's a similar event as `OnCollisionEnter `for Triggers, it's called `OnTriggerEnter`. 
+
+![image](https://user-images.githubusercontent.com/117110618/200488682-aaee9e82-12c9-4fde-b7a0-e9d2974bc592.png)
+
+Note that unlike in OnCollisionEnter, the type of object in the brackets is **_Collider_**, instead of `Collision`, this is very important to get right as it's the difference between something happening and nothing happening.
+
+10. Create a new cube object (MusicTrigger), increase it scale a bit, and click the `IsTrigger` toggle button on the Box Collider component. This makes it so the player can go right through the object and also makes it so the `OnTriggerEnter`-function happens.
+
+![image](https://user-images.githubusercontent.com/117110618/200489202-7409d088-272c-4596-8cf1-0955a9de9e14.png)
+
+11. Now, let’s make a thing where a song starts playing when you enter a trigger, so add a piece of music to an AudioSource in the new MusicTrigger cube and then add the `OnTriggerEnter`-function in a new script called PlayMusicOnTrigger, for example. Remember to turn off **Play on Awake** on the new audio source and instead, play the music from the script. Try it out.
+12. Then let's make it so the music pauses when you exit the cube. So in your new object add an AudioSource with any piece of music attached to it. There is function called `Pause()` for AudioSources, use that to make it so that the music starts playing when you move inside the new cube and pauses when you go out of it. 
 
 If we want the sound only to happen when it hits a specific type of object, we can use tags to make that happen. 
-
-Let’s learn about the difference between triggers and colliders and make sounds for both.
-
-Let’s make a thing where a song starts playing when you enter a trigger and stops when you exit it.
 
 Finally let’s make audio play based on some criteria in the game, like how many points you have.
