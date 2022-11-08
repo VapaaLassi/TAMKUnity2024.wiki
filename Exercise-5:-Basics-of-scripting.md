@@ -38,7 +38,8 @@ Note that unlike in OnCollisionEnter, the type of object in the brackets is **_C
 ![image](https://user-images.githubusercontent.com/117110618/200489202-7409d088-272c-4596-8cf1-0955a9de9e14.png)
 
 11. Now, let’s make a thing where a song starts playing when you enter a trigger, so add a piece of music to an AudioSource in the new MusicTrigger cube and then add the `OnTriggerEnter`-function in a new script called PlayMusicOnTrigger, for example. Remember to turn off **Play on Awake** on the new audio source and instead, play the music from the script. Try it out.
-12. Then let's make it so the music pauses when you exit the cube. So in your new object add an AudioSource with any piece of music attached to it. There is function called `Pause()` for AudioSources, use that to make it so that the music starts playing when you move inside the new cube and pauses when you go out of it. 
+
+12. Then let's make it so the music pauses when you exit the cube. For this we will need a new function called `OnTriggerExit`. So in your new object add an AudioSource with any piece of music attached to it. There is function called `Pause()` for AudioSources, use that and `OnTriggerExit` to make it so that the music starts playing when you move inside the new cube and pauses when you go out of it. 
 
 Finally let’s make the audio change based on something changing in the game. There's a few things are needed to make this happen. This far we've always done `GetComponent<AudioSource>().Play();` to play a sound. This is not very elegant, every time we want to play a sound, we ask the game object for an AudioSource and tell it to play. We can make this better and also make a few new things possible. When we added a second sound to a button at the beginning of the exercise, we added an AudioClip as a parameter and added a new audioclip in the Unity Editor. We can do the same with an AudioSource. 
 
