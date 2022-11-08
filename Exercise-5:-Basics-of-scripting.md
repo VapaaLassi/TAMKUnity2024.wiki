@@ -43,7 +43,7 @@ Note that unlike in OnCollisionEnter, the type of object in the brackets is **_C
 
 Finally let’s make the audio change based on something changing in the game. There's a few things are needed to make this happen. This far we've always done `GetComponent<AudioSource>().Play();` to play a sound. This is not very elegant, every time we want to play a sound, we ask the game object for an AudioSource and tell it to play. We can make this better and also make a few new things possible. When we added a second sound to a button at the beginning of the exercise, we added an AudioClip as a parameter and added a new audioclip in the Unity Editor. We can do the same with an AudioSource. 
 
-13. Add `public AudioSource collisionSound` to the PlayerController script and save it, we should see in the editor that an AudioSource parameter has been added.
+13. Add `public AudioSource collisionSound` to the PlayerSounds script and save it, we should see in the editor that an AudioSource parameter has been added.
 
 ![image](https://user-images.githubusercontent.com/117110618/200492457-c11b6b9e-49ee-4a72-b691-23465a94fb2e.png)
 
