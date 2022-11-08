@@ -45,7 +45,7 @@ Finally let’s make the audio change based on something changing in the game. T
 
 13. Add `public AudioSource collisionSound` to the PlayerSounds script and save it, we should see in the editor that an AudioSource parameter has been added.
 
-![image](https://user-images.githubusercontent.com/117110618/200492457-c11b6b9e-49ee-4a72-b691-23465a94fb2e.png)
+![image](https://user-images.githubusercontent.com/117110618/200545962-f07e573f-467c-445b-bb1a-aea2e489db50.png)
 
 14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
 
