@@ -10,4 +10,14 @@ Here are [the basics of Unity slides](https://github.com/VapaaLassi/TAMKUnity202
 
 ## Project basics
 
-Pick one of three projects and add or change the audio in it.
+Pick one of these three projects to start from.
+* https://assetstore.unity.com/packages/essentials/tutorial-projects/roll-a-ball-tutorial-complete-77198
+* https://assetstore.unity.com/packages/essentials/tutorial-projects/tanks-tutorial-46209
+* https://assetstore.unity.com/packages/essentials/tutorial-projects/foundations-of-audio-183075 (This one needs a URP 3D project instead of a basic 3D project to work)
+* Or any other you are interested in trying out.
+
+Basic things to do:
+* Add music
+* Add sounds to player actions
+* Add mixers for sound effects and music and do a bit of mixing.
+[[Project ideas]]
