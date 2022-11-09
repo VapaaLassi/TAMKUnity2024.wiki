@@ -20,4 +20,4 @@ Basic things to do:
 * Add music
 * Add sounds to player actions
 * Add mixers for sound effects and music and do a bit of mixing.
-For additional challenge, there's the [[Projecat ideas]] page.
+For additional challenge, there's the [[Project ideas]] page.
