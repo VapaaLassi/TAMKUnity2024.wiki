@@ -10,7 +10,7 @@ Here are [the basics of Unity slides](https://github.com/VapaaLassi/TAMKUnity202
 
 ## Project basics
 
-Pick one of these three projects to start from.
+Pick one of these three projects to start from. Create a project and import the project from the Asset Store.
 * https://assetstore.unity.com/packages/essentials/tutorial-projects/roll-a-ball-tutorial-complete-77198
 * https://assetstore.unity.com/packages/essentials/tutorial-projects/tanks-tutorial-46209
 * https://assetstore.unity.com/packages/essentials/tutorial-projects/foundations-of-audio-183075 (This one needs a URP 3D project instead of a basic 3D project to work)
