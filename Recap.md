@@ -9,6 +9,7 @@
 * Audio Source, Audio Clip and Audio Listener
 * Play on Awake for sounds that happen when something appears
 * Loop on music
+* Audio Mixer in Unity
 
 ## Scripting with Audio
 * Automatic Unity functions like Start and Update. Update() happens on every frame, which is 60 times a second, Start() happens when the game starts.
