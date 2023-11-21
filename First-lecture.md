@@ -18,7 +18,7 @@ We will learn what Unity is and how to create projects with it. Basics of the ed
 
 Audio in Unity. How it works, how we set it up. Mixers, parameters, audio zones etc. How audio is used through gameplay scripts. Showing the project bases, talking about what type of things you would like to do with them.
 
-**Day 3 (next week 8.11.):**
+**Day 3 (next week 29.11.):**
 
 More advanced audio and scripting topics based on your wishes, working on projects.
 
