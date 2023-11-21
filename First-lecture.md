@@ -42,7 +42,7 @@ It is subscription-based, but the subscription only applies to users/companies t
 It is almost universally cross-platform (all the consoles, mobile, PC, Mac Linux, browser etc.) and the editor itself is compatible with Windows, Mac and Linux(?). There is a ton of resources, assets and support available for the platform, so it still feels like a safe bet for the future.
 ## Why not Unity?
 * Unity is old and a bit clumsy, and while it is so customizable that many of the problems can be fixed, it is definitely starting to show its age.
-There’s some things you can’t be done with Unity and we will get to some of those during this course
+There’s some things that can’t be done with Unity and we will get to some of those during this course
 * Unity (the company) has been making some concerning strategy moves lately like calling a big part of their users “idiots” and clearly prioritizing ad-systems, analytics and other monetization-related features over the actual editor.
 * It’s subscription-based and they just raised the prices, it’s 2000$ a year per user for any studio that has revenue *or funding* that exceeds 100 000$ a year.
 ## What else is there?
