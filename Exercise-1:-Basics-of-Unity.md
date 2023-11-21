@@ -30,13 +30,14 @@ When you are done with the placement of all the objects, you can move on to the 
 
 **Tip**: You might need to scroll down in the right side of the inspector tab to find the button to add new components if there is already many components on the object.
 
-5. So, to introduce some audio to this course, find the floating cube object and add an AudioSource to it. Then add any music audio file that is over a minute long. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
+5. So, to introduce some audio to this course, create an _empty_ GameObject add an AudioSource to it. Then add any music audio file to it.
+6. Press play again. You should now hear music.
+7. Then to test the how 3D sound works, find the floating cube object and add an AudioSource to it. Then add any audio file to the audio source and make sure to tick the "Loop"-box. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
-    ![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
+![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
 
-6. Let’s press play again. You should now hear music.
-7. Now, let’s stay in the play mode and do something stupid. While the game is still running, change over to the scene tab. Find the floor/plane in the scene and turn off the collider, by clicking the little toggle box in the collider component. 
-8. Instantly something should happen. First, the box should drop down through the floor. Also, if you were listening closely, the music should fade out and disappear. Why does that happen? Well, we will learn that when we get to talking about Audio in Unity.
+8. Now, let’s stay in the play mode and do something stupid. While the game is still running, change over to the scene tab. Find the floor/plane in the scene and turn off the collider, by clicking the little toggle box in the collider component. 
+9. Instantly something should happen. First, the box should drop down through the floor. Also, if you were listening closely, the sound should fade out and disappear. Why does that happen? Well, we will learn that when we get to talking about Audio in Unity.
 * EXTRA TASK 1: To really learn how nothing that happens in play mode is permanent, press play, make sure the play button is pressed down and switch over to the scene tab. Then, mess up the scene as much as possible. Add new objects, random components, delete existing ones, make something 10 times bigger, move things around, duplicate something 15 times, anything you can think of. Then, when you are happy with the mess you’ve made, click the play button and everything should go back to exactly how they were.
 * EXTRA TASK 2: If you still have time and your scene properly reset, you can try to look around the scene objects and their components and figure out why the music faded out.
 
