@@ -34,7 +34,7 @@ When you are done with the placement of all the objects, you can move on to the 
 6. Press play again. You should now hear music.
 7. Then to test the how 3D sound works, find the floating cube object and add an AudioSource to it. Then add any audio file to the audio source and make sure to tick the "Loop"-box. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
-![audiosource](https://user-images.githubusercontent.com/117110618/199079026-170779d6-0407-4a7a-b432-21839dae991a.png)
+<img width="522" alt="Screenshot 2023-11-21 at 10 07 36" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/97cc3509-6ed4-4bbc-8f13-6489abb454f3">
 
 8. Now, let’s stay in the play mode and do something stupid. While the game is still running, change over to the scene tab. Find the floor/plane in the scene and turn off the collider, by clicking the little toggle box in the collider component. 
 9. Instantly something should happen. First, the box should drop down through the floor. Also, if you were listening closely, the sound should fade out and disappear. Why does that happen? Well, we will learn that when we get to talking about Audio in Unity.
