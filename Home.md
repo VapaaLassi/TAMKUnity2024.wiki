@@ -1,4 +1,4 @@
-Welcome to the TAMKUnity2022 wiki!
+Welcome to the TAMKUnity2023 wiki!
 
 Here will be all the relevant information on the course as well as instructions for exercises and course projects.
 
