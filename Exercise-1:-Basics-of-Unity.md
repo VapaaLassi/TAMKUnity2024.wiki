@@ -39,7 +39,7 @@ When you are done with the placement of all the objects, you can move on to the 
 8. Now, let’s stay in the play mode and do something stupid. While the game is still running, change over to the scene tab. Find the floor/plane in the scene and turn off the collider, by clicking the little toggle box in the collider component. 
 9. Instantly something should happen. First, the box should drop down through the floor. Also, if you were listening closely, the sound should fade out and disappear. Why does that happen?
 * EXTRA TASK 1: To really learn how nothing that happens in play mode is permanent, press play, make sure the play button is pressed down and switch over to the scene tab. Then, mess up the scene as much as possible. Add new objects, random components, delete existing ones, make something 10 times bigger, move things around, duplicate something 15 times, anything you can think of. Then, when you are happy with the mess you’ve made, click the play button and everything should go back to exactly how they were.
-* EXTRA TASK 2: If you still have time and your scene properly reset, you can try to look around the scene objects and their components and figure out why the music faded out.
+* EXTRA TASK 2: If you still have time and your scene properly reset, you can try to look around the scene objects and their components and figure out why the sound faded out.
 
 
 
