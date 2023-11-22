@@ -39,17 +39,17 @@ It’s an all-encompassing and customizable game editor that has a strong C# scr
 It is subscription-based, but the subscription only applies to users/companies that are making over 100 000$ a year, which also makes it accessible to students and hobbyists.
 
 ## Why Unity?
-It is almost universally cross-platform (all the consoles, mobile, PC, Mac Linux, browser etc.) and the editor itself is compatible with Windows, Mac and Linux(?). There is a ton of resources, assets and support available for the platform, so it still feels like a safe bet for the future.
+It is almost universally cross-platform (all the consoles, mobile, PC, Mac Linux, browser etc.) and the editor itself is compatible with Windows, Mac and Linux(?). There is a ton of resources, assets and support available for the platform, so it still is a safe-ish bet for the future.
 ## Why not Unity?
 * Unity is old and a bit clumsy, and while it is so customizable that many of the problems can be fixed, it is definitely starting to show its age.
-There’s some things that can’t be done with Unity and we will get to some of those during this course
+There’s some things that can’t be done with Unity and we might get to some of those during this course
 * Unity (the company) has been making some concerning strategy moves lately like calling a big part of their users “idiots” and clearly prioritizing ad-systems, analytics and other monetization-related features over the actual editor.
 * It’s subscription-based and they just raised the prices, it’s 2000$ a year per user for any studio that has revenue *or funding* that exceeds 100 000$ a year.
 ## What else is there?
 * Unreal Engine has turned out to be a real competitor for Unity, though still mainly on 3D games with nice graphics, the mobile space is still dominated by Unity and the indie 2D games scene is also mainly Unity
 * Game Maker is great for smaller 2D games and is a bit less heavy to learn compared to Unity
-* Godot is an open source direct competitor to Unity that tries to fix all of Unity’s silliest problems. It has some hype around it and a new bigger version is coming out soon. It’s still impossible to tell if it will work out or not.
-* Custom engines. If you go to massively big company, they might be using some tech they build from scratch. The implications for sound are frightening to say the least. Also, if you want to make a game, don't make a custom engine. You might make an engine, but you will probably never finish a game.
+* Godot is an open source direct competitor to Unity that tries to fix all of Unity’s silliest problems. It has some hype around it and a new bigger version came out recently. It's still limited compared to Unity, but Unity's recent blunders caused Godot to receive tens of thousands of additional monthly funding, so it will keep catching up to Unity.
+* Custom engines. If you go to a massively big company, they might be using some tech they build from scratch. The implications for sound are frightening to say the least. Also, if you want to make a game, don't make a custom engine. You might make an engine, but you will probably never finish a game.
 
 # Questions for you
 * What is your background?
