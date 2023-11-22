@@ -32,7 +32,7 @@ When you are done with the placement of all the objects, you can move on to the 
 
 5. So, to introduce some audio to this course, create an _empty_ GameObject add an AudioSource to it. Then add any music audio file to it.
 6. Press play again. You should now hear music.
-7. Then to test the how 3D sound works, find the floating cube object and add an AudioSource to it. Then add any audio file to the audio source and make sure to tick the "Loop"-box. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
+7. Then to test the how 3D sound works, find the floating cube object and add an AudioSource to it. Then add any audio file that you can hear over the music to the audio source and make sure to tick the "Loop"-box. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
     <img width="522" alt="Screenshot 2023-11-21 at 10 07 36" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/97cc3509-6ed4-4bbc-8f13-6489abb454f3">
 
