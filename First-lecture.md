@@ -29,7 +29,7 @@ Finishing projects, short final lectures about game audio in general, (optional)
 ## General notes on the course
 Ask anything anytime, I’ve been doing this for a long time, so I might use some game industry jargon that is not familiar to you, or might be going too fast with Unity or scripting, so if you are confused or have a question, it’s almost certain someone else has the same question or problem, so please do ask.
 
-I’m running this course for the first time, so if you have any ideas for improvement or frustrations to share, tell them to me after the class, during breaks or over email. 
+I’m running this course for the second time, so if you have any ideas for improvement or frustrations to share, tell them to me after the class, during breaks or over email. 
 
 # What is Unity?
 Unity is the industry-standard game creation tool. If you go work at a company (and it’s not Remedy or Housemarque) or you go to a game jam in Finland , there is a very good chance that you'll be using Unity to create the games.
