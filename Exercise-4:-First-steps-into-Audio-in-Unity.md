@@ -1,3 +1,4 @@
+## Before you start
 **If you press spacebar and the animals just fly through the tractors, instead of colliding, go to the top options bar to Edit->Project Settings-> Physics and set Simulation Mode to Fixed Update!**
 
 For some reason on TAMK machines, it defaults to "Script"
@@ -7,6 +8,7 @@ For some reason on TAMK machines, it defaults to "Script"
 <img width="953" alt="Screenshot 2023-11-22 at 14 48 05" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/67770046-7e7a-4080-a596-68d18d1b1480">
 
 
+# The actual Exercise
 So when that is working as it should, we can move on to a ready-made tutorial:
 
 https://www.kodeco.com/3713986-unity-audio-tutorial-getting-started
