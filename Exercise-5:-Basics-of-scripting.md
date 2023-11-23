@@ -52,9 +52,13 @@ Finally let’s make the audio change based on something changing in the game. T
 
 14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
 
-This also makes it possible to change the clip that plays on collision for example. The PlayerController-script is counting collisions so we can for example change the collision sound after 5 collisions.
 
-15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a parameter or use GetComponent\<AudioSource\>(), like before.
+The next section is a bit unintuitive and should be considered an extra task, we'll go through it in class on the second week's Wednesday:
+We can also modify the AudioSource from a different script. So, the PlayerSounds logic keeps playing the assigned AudioClip everytime we collide with anything. So, what happens if we change the audioclip that is played from somewhere else? 
+
+The PlayerController-script is counting collisions so we could for example change the collision sound after 5 collisions.
+
+15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a public parameter (or do the trick from step 14 and set it by doing `audioSource = GetComponent<AudioSource>();` within the brackets of the `Start()`-function.
 
 16. We can use an `if`-statement to change the sound after 5 collisions. So, for this example add `if(collisions > 4)` to the `Update()`-function of the PlayerController-script.
 
