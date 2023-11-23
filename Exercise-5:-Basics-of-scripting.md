@@ -12,7 +12,7 @@ First up, let’s make it so that pressing a button makes a sound, already very 
 2. Modify this code so that instead of Space, a sound is played when the player presses some letter on the keyboard.
 3. Then make it so there’s two different sounds you can make. For this we will need a parameter. So between PlayerSounds and Start, we should add a slot for an AudioClip.
  
-![image](https://user-images.githubusercontent.com/117110618/199431159-aac37a0d-4813-4118-ba36-3764ef8de0c6.png)
+<img width="424" alt="Screenshot 2023-11-23 at 11 42 55" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/802a3b9b-aa74-48a8-a483-8210ba31c5ba">
 
 4. Now if you open the editor, you should see a slot for an Audio Clip in the PlayerSounds component, which is called otherSound. Add something there. 
 5. Then copy the code for playing a sound when pressing a button, but instead of using just `Play()`, change it to `PlayOneShot(otherclip)`, also change which key makes the sound play. Now you should be able to play two different sounds when you press different buttons.
