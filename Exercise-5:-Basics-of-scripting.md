@@ -5,6 +5,8 @@ So, to massively simplify programming, it's like working with a trained dog. The
 
 First up, let’s make it so that pressing a button makes a sound, already very useful for games like Untitled Goose Game. Let's start a new project and [install this unity package](https://github.com/VapaaLassi/TAMKUnity2022/raw/main/PlayerController.unitypackage) to it.
 
+There's no ready-made scene for this exercise, you can just add a floor to the scene and drag the HeroCube-object from the project window into the scene. HeroCube is the Player object, it was just given a silly, confusing name for no reason. (Which is also often the case in many game projects)
+
 1. You should add a new script from the New Component-button to the Player object. You can call it PlayerSounds. Also, add an Audio Source to the object and add any AudioClip sound effect to it.
 
 ![image](https://user-images.githubusercontent.com/117110618/199428979-2efcec38-f44f-45e7-ad33-92a457988a36.png)
@@ -52,11 +54,13 @@ Finally let’s make the audio change based on something changing in the game. T
 
 This also makes it possible to change the clip that plays on collision for example. The PlayerController-script is counting collisions so we can for example change the collision sound after 5 collisions.
 
-15. We can use an `if`-statement to do this. So, for this example add `if(collisions > 4)` to the `Update()`-function.
+15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a parameter or use GetComponent<AudioSource>(), like before.
+
+16. We can use an `if`-statement to change the sound after 5 collisions. So, for this example add `if(collisions > 4)` to the `Update()`-function of the PlayerController-script.
 
 ![image](https://user-images.githubusercontent.com/117110618/200494416-9a5fd93b-88ae-4d22-9555-5efb5de2e8c6.png)
 
-16. Then within the {}-brackets of that `if`-statement, change the clip of the collisionSound-AudioSource, with `audioSource.clip = yourClip`. (yourClip is just a placeholder for some new clip you add to the script)
-17. Now, after 4 collisions the collision sound should change to your new sound. 
+17. Then within the {}-brackets of that `if`-statement, change the clip of the collisionSound-AudioSource, with `audioSource.clip = yourClip`. (yourClip is just a placeholder for some new clip you add to the script)
+18. Now, after 4 collisions the collision sound should change to your new sound. 
 
 
