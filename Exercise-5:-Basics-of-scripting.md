@@ -54,7 +54,7 @@ Finally let’s make the audio change based on something changing in the game. T
 
 This also makes it possible to change the clip that plays on collision for example. The PlayerController-script is counting collisions so we can for example change the collision sound after 5 collisions.
 
-15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a parameter or use GetComponent<AudioSource>(), like before.
+15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a parameter or use GetComponent\<AudioSource\>(), like before.
 
 16. We can use an `if`-statement to change the sound after 5 collisions. So, for this example add `if(collisions > 4)` to the `Update()`-function of the PlayerController-script.
 
