@@ -1,5 +1,5 @@
 ## Before you start
-**If you press spacebar and the animals just fly through the tractors, instead of colliding, go to the top options bar to Edit->Project Settings-> Physics and set Simulation Mode to Fixed Update!**
+If you press spacebar and the animals just fly through the tractors, instead of colliding, go to the top options bar to Edit->Project Settings-> Physics and set Simulation Mode to **Fixed Update**!
 
 For some reason on TAMK machines, it defaults to "Script"
 
