@@ -1,6 +1,6 @@
 This is an experimental exercise where you can start doing new audio programming tasks with the help of AI chatbots. I tested a few and for basic audio logic, all of them seemed to perform well enough. ChatGPT seemed to produce the shortest and least weird code.
 
-You can create a new scene or new project for this or keep expanding the one from lesson 5. If you start a new one [Here is the unity package that has a basic player controller.](https://github.com/VapaaLassi/TAMKUnity2022/raw/main/PlayerController.unitypackage)
+You can create a new scene or new project for this or keep expanding the one from lesson 5. If you start a new one, [here is the unity package that has a basic player controller.](https://github.com/VapaaLassi/TAMKUnity2022/raw/main/PlayerController.unitypackage)
 
 So remember what you learned from doing programming on your own and try to make things happen that weren't taught on the course. This is in preparation of making your own projects next week. From this point on you should start learning what you want to learn or what interests you.
 
