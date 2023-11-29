@@ -18,7 +18,7 @@ There's no ready-made scene for this exercise, you can just add a floor to the s
     <img width="428" alt="Screenshot 2023-11-23 at 11 45 31" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/73be39bd-19fd-486e-b932-a019a623ae3a">
 
 4. Now if you open the editor, you should see a slot for an Audio Clip in the PlayerSounds component, which is called otherSound. Having the word 'public' before AudioSource is critical, it makes it so that it can be modified from outside the script. Add a sound to there. 
-5. Then copy the code for playing a sound when pressing a button, but instead of using just `Play()`, change it to `PlayOneShot(otherclip)`, also change which key makes the sound play. Now you should be able to play two different sounds when you press different buttons.
+5. Then copy the code for playing a sound when pressing a button, but instead of using just `Play()`, change it to `PlayOneShot(otherSound)`, also change which key makes the sound play. Now you should be able to play two different sounds when you press different buttons.
 
 Next up let's learn how to use Unity's existing functions to play sounds. Let’s make a sound when something hits something else. 
 
