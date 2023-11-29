@@ -7,3 +7,14 @@
 * Reverb zones
 * Attenuation changes either by hand or by script
 
+# Minimum version of Roll-a-Ball
+* Sounds for scoring
+* Sounds for collisions
+* Music
+* Victory sound or changing music when the player wins
+
+### Expansion options (requires AI tools, googling or testing)
+* Variations of scoring sounds
+* Fading music in and out
+* Fading a new layer to the music
+
