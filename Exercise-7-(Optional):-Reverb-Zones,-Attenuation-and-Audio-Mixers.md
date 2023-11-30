@@ -1,7 +1,5 @@
-You can continue from Exercise 5 or start a new project with the PlayerController package installed.
+Unfortunately, I got ill and didn't have the time and energy to do a proper exercise for these.
 
-1. Add a sound to the FootStep function in the PlayerController.
-2. Add a Reverb Zone or two, play around with the Reverb Zone distances and settings, as well as the player Audio Source Reverb Zone Mix settings.
-3. Add a new mixer for sound effects and music. Set that mixer to all the relevant audio sources.
-4. Add some attenuations to the mixers and see how they work.
-5. Try out changing mixer group parameters from a script. This requires adding a new parameter to the group, setting the parameter as exposed and giving it a reasonable name. Then you can get the MixerGroup from the AudioSource and use the mixerGroups [SetFloat-function](https://docs.unity3d.com/ScriptReference/Audio.AudioMixer.SetFloat.html) to change it. 
+[This video shows quite well the basics.](https://youtu.be/IxHPzrEq1Tc?si=63n4GXSajMsERj9v)
+
+[https://youtu.be/9tqi1aXlcpE?si=vFdtzWy1LZ8LXTd9](And this video explains how you can modify the mixer effects from a script.)
