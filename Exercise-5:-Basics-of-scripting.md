@@ -53,6 +53,8 @@ Finally let’s make the audio change based on something changing in the game. T
 14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
 
 
+### TODO: Replace this with a floor area that changes the player's movement sound
+
 The next section is a bit unintuitive and should be considered an extra task, we'll go through it in class on the second week's Wednesday:
 We can also modify the AudioSource from a different script. So, the PlayerSounds logic keeps playing the assigned AudioClip everytime we collide with anything. So, what happens if we change the audioclip that is played from somewhere else? 
 
