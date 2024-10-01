@@ -55,18 +55,9 @@ Finally let’s make the audio change based on something changing in the game. T
 
 ### TODO: Replace this with a floor area that changes the player's movement sound
 
+Make a script that holds another audio clip, that can be swapped to PlayerSounds on trigger. Then make a way to reset it to original sound by storing it in the PlayerSounds script.
+
 The next section is a bit unintuitive and should be considered an extra task, we'll go through it in class on the second week's Wednesday:
 We can also modify the AudioSource from a different script. So, the PlayerSounds logic keeps playing the assigned AudioClip everytime we collide with anything. So, what happens if we change the audioclip that is played from somewhere else? 
-
-The PlayerController-script is counting collisions so we could for example change the collision sound after 5 collisions.
-
-15. This time we will be editing a different script. Which is the PlayerController, you can find it from the HeroCube-object. It is currently missing a way to access the AudioSource. You can add it as a public parameter (or do the trick from step 14 and set it by doing `audioSource = GetComponent<AudioSource>();` within the brackets of the `Start()`-function.
-
-16. We can use an `if`-statement to change the sound after 5 collisions. So, for this example add `if(collisions > 4)` to the `Update()`-function of the PlayerController-script.
-
-![image](https://user-images.githubusercontent.com/117110618/200494416-9a5fd93b-88ae-4d22-9555-5efb5de2e8c6.png)
-
-17. Then within the {}-brackets of that `if`-statement, change the clip of the collisionSound-AudioSource, with `audioSource.clip = yourClip`. (yourClip is just a placeholder for some new clip you add to the script)
-18. Now, after 4 collisions the collision sound should change to your new sound. 
 
 
