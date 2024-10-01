@@ -2,7 +2,7 @@ Prefabs make making games possible, they are one of the most important parts of 
 
 So instead we are going to use prefabs. The word is a bit strange, but what it essentially means is a blueprint of an object. So instead of a cube, we place a blueprint of a cube. Then when the game starts, all the blueprint are replaced with whatever the blueprint tells them to be. 
 
-Another way to think about them could be an e-book or these instructions. Everyone downloads a copy of it onto their device. If there is a typo in the text, it can be fixed and the updated version will automatically be updated on every device when it refreshes. This also means that we can go and modify a prefab and all the changes we make there are automatically updated to any instances of that prefab. 
+Another way to think about them could be an e-book or these instructions. Everyone downloads a copy of it onto their device. If there is a mistake in the text, it can be fixed and the updated version will automatically be updated on every device when it refreshes. This also means that we can go and modify a prefab and all the changes we make there are automatically updated to any copies of that prefab. 
 
 
 1. So let’s expand our old scene or start a new one. Let’s create a cube. Then let’s drag the cube from the Hierarchy tab into the Project part of the window, which is the easiest way to create a prefab. The name of the cube should turn blue in the Hierarchy tab.
