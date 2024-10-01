@@ -55,8 +55,7 @@ There’s some things that can’t be done with Unity and we might get to some o
 
 # Questions for you
 * What is your background?
-* Has anyone worked with interactive media or games?
-* Has anyone used Unity before?
-* Has anyone done programming before?
+* Has you worked with interactive media or games?
+* Has you used Unity before?
+* Has you done programming before?
 * What is the thing that most interests you about audio in games?
-* Would you be interested in a lecture like "What makes sound design for games uniquely weird and difficult?"
