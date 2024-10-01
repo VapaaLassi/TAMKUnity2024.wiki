@@ -56,8 +56,3 @@ Finally let’s make the audio change based on something changing in the game. T
 ### TODO: Replace this with a floor area that changes the player's movement sound
 
 Make a script that holds another audio clip, that can be swapped to PlayerSounds on trigger. Then make a way to reset it to original sound by storing it in the PlayerSounds script.
-
-The next section is a bit unintuitive and should be considered an extra task, we'll go through it in class on the second week's Wednesday:
-We can also modify the AudioSource from a different script. So, the PlayerSounds logic keeps playing the assigned AudioClip everytime we collide with anything. So, what happens if we change the audioclip that is played from somewhere else? 
-
-
