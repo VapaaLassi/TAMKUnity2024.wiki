@@ -31,6 +31,9 @@ Ask anything anytime, I’ve been doing this for a long time, so I might use som
 
 I’m running this course for the third time, so if you have any ideas for improvement or frustrations to share, tell them to me after the class, during breaks or over email. 
 
+### Grading
+This part of the course is just doing things, so if you do all the exercises and the final project, you'll get full marks.
+
 # What is Unity?
 Unity is the industry-standard game creation tool. If you go work at a company (and it’s not Remedy or Housemarque) or you go to a game jam in Finland , there is a very good chance that you'll be using Unity to create the games.
 
