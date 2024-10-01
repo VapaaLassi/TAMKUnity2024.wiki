@@ -9,6 +9,8 @@ You might need to make an Unity account to be able to download anything from the
 7. Find Roll-a-ball from the list and download/import it.
 8. Press play and make sure that you can control the game with arrow keys.
 
+If you can't control the game, you might need to go to the top options bar and choose Edit->Project Settings-> Physics and set Simulation Mode to Fixed Update.
+
 ### Part 2: Downloading assets to an existing project
 1. Don't make a new project, keep the roll-a-ball scene open.
 2. Download new sound assets from the Asset Store and listen to them through the Project window to see what you got.
