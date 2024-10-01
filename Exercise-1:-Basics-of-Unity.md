@@ -2,10 +2,10 @@ First off, Create a new 3D project in Unity.
 
 ![target](https://user-images.githubusercontent.com/117110618/199076448-f3fb7a2a-0c85-428e-ac23-346996b96c53.png)
 
-Create a scene that looks somewhat like this.
+The first goal is to create a scene that looks somewhat like the picture above.
 
-Relevant things:
-* All the objects in the scene exist and are approximately the same size and position as the picture
+Things to keep in mind:
+* All the objects in the scene exist and are about the same size and position as the picture
 * The camera angle is pretty much the same as in the picture, it can be a bit closer or farther back, but you should be able to see everything.
 * The light comes from the right side
 * There is a floor that the shadows can be casted on, it can be any size. As long as all the objects are on top of it.
@@ -14,7 +14,7 @@ Relevant things:
 
 When you are done, press play. Then go to the game view tab and you’ll see if the camera position is correct.
 
-**Tip**: Any changes you make while in play mode are temporary. There will be many many times where something you worked on for half an hour will just instantly disappear. Might be worth it to go to the options to add a color tint to the editor while in play mode to save a lot of unnecessary repeated work. It's under `Edit -> Preferences` in the top menu. 
+**Tip**: Any changes you make while in play mode are temporary. There will be many many times where something you worked on for half an hour will just instantly disappear. Might be worth it to go to the options (It's under `Edit -> Preferences` in the top menu.) to add a color tint to the editor while in play mode to save a lot of unnecessary repeated work. 
 
 ![tint](https://user-images.githubusercontent.com/117110618/199311534-2dfb0864-14f0-4931-abc2-a068747517d2.PNG)
 
@@ -31,6 +31,7 @@ When you are done with the placement of all the objects, you can move on to the 
 **Tip**: You might need to scroll down in the right side of the inspector tab to find the button to add new components if there is already many components on the object.
 
 5. So, to introduce some audio to this course, create an _empty_ GameObject add an AudioSource to it. Then add any music audio file to it.
+    * You can drag and drop audio files into the Project tab
 6. Press play again. You should now hear music.
 7. Then to test the how 3D sound works, find the floating cube object and add an AudioSource to it. Then add any audio file that you can hear over the music to the audio source and make sure to tick the "Loop"-box. Also, find the Spatial Blend setting in the audio source and turn it all the way to the 3D end.
 
