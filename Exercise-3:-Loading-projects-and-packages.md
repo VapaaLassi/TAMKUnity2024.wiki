@@ -10,6 +10,11 @@ You might need to make an Unity account to be able to download anything from the
 8. Press play and make sure that you can control the game with arrow keys.
 
 If you can't control the game, you might need to go to the top options bar and choose Edit->Project Settings-> Physics and set Simulation Mode to Fixed Update.
+For some reason on TAMK machines, it defaults to "Script"
+
+<img width="283" alt="Screenshot 2023-11-22 at 14 51 01" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/72714c2f-efc9-4f78-b02c-a3126a21fd03">
+
+<img width="953" alt="Screenshot 2023-11-22 at 14 48 05" src="https://github.com/VapaaLassi/TAMKUnity2023/assets/117110618/67770046-7e7a-4080-a596-68d18d1b1480">
 
 ### Part 2: Downloading assets to an existing project
 1. Don't make a new project, keep the roll-a-ball scene open.
