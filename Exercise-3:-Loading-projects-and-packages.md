@@ -37,6 +37,8 @@ https://assetstore.unity.com/packages/audio/sound-fx/shooting-sound-177096
 https://assetstore.unity.com/packages/audio/sound-fx/free-casual-game-sfx-pack-54116#content
 
 ### Part 3: Setting up the farm scene in Unity.
+Before you start this part, make sure to close any Unity windows/projects you have open. Having Unity Hub open is fine.
+
 For exercise 4, we need to download a project and patch it with a Unity package. The project download is a bit out of date, but that is often the case with tutorials or even some actual projects.
 
 We can download the base of the project from here: https://github.com/gordon2012/tut-unity-barnblaster 
