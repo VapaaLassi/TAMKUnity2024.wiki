@@ -58,7 +58,7 @@ Finally let’s make the audio change based on something changing in the game. T
 
 16. Add a new public AudioSource called 'footstepsAudio' to the PlayerSounds script. Then when you check PlayerSounds from Unity you should have an empty slot for an AudioSource. You can either click the small circle next to it, or drag your new Empty object with the AudioSource into that slot.
 
-17. Then add two new functions to PlayerSounds, Reset and SwapFootstep (AudioClip newFootstep). You will also need to add a public AudioClip to hold the original footstep sound.
+17. Then add two new functions to PlayerSounds, Reset and SwapClip (AudioClip newFootstep). You will also need to add a public AudioClip to hold the original footstep sound.
 ![FootstepFunctions](https://github.com/user-attachments/assets/3831c87e-d98c-4ed7-94af-5d8df7c8ec6b)
 
 18. Set your footstep sound both to the script and the AudioSource. (Or if you like, and want to be lazy the programmer way, set the AudioClip into the footstepsAudio-AudioSource the Start()-function of PlayerSounds)
