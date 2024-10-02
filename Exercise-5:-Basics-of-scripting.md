@@ -52,7 +52,28 @@ Finally let’s make the audio change based on something changing in the game. T
 
 14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
 
+[The next section was added for 2024 to replace an old confusing part, but this new one turned out way longer. So it's an additional challenge you can do if it seems interesting, but it's not required.]
 
-### TODO: Replace this with a floor area that changes the player's movement sound
+15. To make an even better use case for having separate and multiple audioSources, let's add footSteps. Add a new empty GameObject under the player GameObject and add an AudioSource to it.
 
-Make a script that holds another audio clip, that can be swapped to PlayerSounds on trigger. Then make a way to reset it to original sound by storing it in the PlayerSounds script.
+16. Add a new public AudioSource called 'footstepsAudio' to the PlayerSounds script. Then when you check PlayerSounds from Unity you should have an empty slot for an AudioSource. You can either click the small circle next to it, or drag your new Empty object with the AudioSource into that slot.
+
+17. Then add two new functions to PlayerSounds, Reset and SwapFootstep (AudioClip newFootstep). You will also need to add a public AudioClip to hold the original footstep sound.
+
+18. Set your footstep sound both to the script and the AudioSource. (Or if you like, and want to be lazy the programmer way, set the AudioClip into the footstepsAudio-AudioSource the Start()-function of PlayerSounds)
+
+19. Set the footsteps AudioSource to Loop and PlayOnStart (We could do this in a better way, but for now it's fine)
+
+21. Press play and check that you are hearing the footstep sound on loop while you move around.
+
+22. Create a new cube that works as a trigger over some area around the play plane. You can make it a different color if you like.
+
+23. Add a new script to this new trigger that is named something like ChangeMovementSoundOnTrigger.
+
+24. Add a 'public AudioClip metalFootsteps' to the new script. This is where we should add an alternate footstep sound.
+
+25. In 'OnTriggerEnter', we can use GetComponent to get the PlayerSounds script and use any function in it. So let's do 'collider.gameObject.GetComponent<PlayerSounds>().SwapClip(metalFootsteps);'
+
+26. In 'OnTriggerExit', we can do the same, but instead of SwapClip, we do Reset().
+
+27. Test it, now if you walk into the new trigger, the looping footstep sound should change while you are inside the trigger and swap back when you go somewhere else.
