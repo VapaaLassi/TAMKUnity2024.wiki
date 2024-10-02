@@ -44,19 +44,11 @@ Note that unlike in OnCollisionEnter, the type of object in the brackets is **_C
 
 12. Then let's make it so the music pauses when you exit the cube. For this we will need a new function called `OnTriggerExit`. So in your new object add an AudioSource with any piece of music attached to it. There is function called `Pause()` for AudioSources, use that and `OnTriggerExit` to make it so that the music starts playing when you move inside the new cube and pauses when you go out of it. 
 
-Finally let’s make the audio change based on something changing in the game. There's a few things are needed to make this happen. This far we've always done `GetComponent<AudioSource>().Play();` to play a sound. This is not very elegant, every time we want to play a sound, we ask the game object for an AudioSource and tell it to play. We can make this better and also make a few new things possible. When we added a second sound to a button at the beginning of the exercise, we added an AudioClip as a parameter and added a new audioclip in the Unity Editor. We can do the same with an AudioSource. 
-
-13. Add `public AudioSource collisionSound` to the PlayerSounds script and save it, we should see in the editor that an AudioSource parameter has been added.
-
-![image](https://user-images.githubusercontent.com/117110618/200545962-f07e573f-467c-445b-bb1a-aea2e489db50.png)
-
-14. We can add the AudioSource by hand by just dragging the AudioSource from right under it or we can do that automatically to save us the trouble. In the `Start()`-function we already set a Rigidbody to a parameter, so we can do the same for an AudioSource, by adding `collisionSound = GetComponent<AudioSource>();` to the `Start()` script. After this we no longer need to ask for the AudioSource every time, we can just use `collisionSound.Play()` instead.
-
 [The next section was added for 2024 to replace an old confusing part, but this new one turned out way longer. So it's an additional challenge you can do if it seems interesting, but it's not required.]
 
-15. To make an even better use case for having separate and multiple audioSources, let's add footSteps. Add a new empty GameObject under the player GameObject and add an AudioSource to it.
+15. To show how we can use multiple audioSources in interesting ways, let's add footSteps. So, to do that, add a new empty GameObject under the player object and add an AudioSource to it.
 
-16. Add a new public AudioSource called 'footstepsAudio' to the PlayerSounds script. Then when you check PlayerSounds from Unity you should have an empty slot for an AudioSource. You can either click the small circle next to it, or drag your new Empty object with the AudioSource into that slot.
+16. Add a new `public AudioSource` called 'footstepsAudio' to the PlayerSounds script. Then when you check PlayerSounds from Unity you should have an empty slot for an AudioSource. You can either click the small circle next to it, or drag your new Empty object with the AudioSource into that slot.
 
 17. Then add two new functions to PlayerSounds, Reset and SwapClip (AudioClip newFootstep). You will also need to add a public AudioClip to hold the original footstep sound.
 ![FootstepFunctions](https://github.com/user-attachments/assets/3831c87e-d98c-4ed7-94af-5d8df7c8ec6b)
