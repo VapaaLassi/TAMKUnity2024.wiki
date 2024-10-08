@@ -2,7 +2,7 @@ This is an experimental exercise where you can start doing new audio programming
 
 You can create a new scene or new project for this or keep expanding the one from lesson 5. If you start a new one, [here is the unity package that has a basic player controller.](https://github.com/VapaaLassi/TAMKUnity2022/raw/main/PlayerController.unitypackage)
 
-So remember what you learned from doing programming on your own and try to make things happen that weren't taught on the course. This is in preparation of making your own projects next week. From this point on you should start learning what you want to learn or what interests you.
+So remember what you learned from doing programming on your own and try to make things happen that weren't taught on the course. This is in preparation of making your own projects. From this point on you should start learning what you want to learn or what interests you.
 
 Examples to try:
 * Play a sound after a delay
