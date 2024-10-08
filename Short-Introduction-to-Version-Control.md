@@ -18,3 +18,6 @@ The way to avoid this is working in Prefabs instead of Scenes. So player charact
 
 ## Audio files and Version Control
 Git also doesn't manage large files that well, and audio, especially music, tends to be pretty big. There are things like Git LFS (Large File Storage) that tries to solve it, but that needs to be set up. Also, sometimes, if you are using WWise, FMOD or other middleware, the project files for that might be a completely separate repository, so to run the game with new audio, you need to build the FMOD project, copy it over to the right folder in the Unity project and then run the game.
+
+## .gitignore and Unity
+There's a file called .gitignore that marks which files are *not* included in the backups or shared with others. These depend on the program you are using as most of them tend to generate a lot of random stuff that just makes the program work, but are not needed to make the project work. For Unity there are ready made ones that are absolutely required to make version control work.
