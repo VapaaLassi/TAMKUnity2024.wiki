@@ -1,0 +1,5 @@
+If you would like to do more programming, it's probably better to start from the beginning instead of the middle like we did on the course. A good option for that is the University of Helsinki free online course. In English: [Python Mooc](https://programming-24.mooc.fi/) In Finnish: [https://ohjelmointi-24.mooc.fi/](Python MOOC suomeksi.)
+
+If you want to delve deeper into Game Audio, one option is a website dedicated to it, called [https://www.gameaudiolearning.com/learningroadmap](Game Audio Learning)
+
+My biggest recommendation is joining a Game Jam. The biggest one is coming up in January 2025, called [https://globalgamejam.org/](Global Game Jam). Almost every bigger city will have one or more physical locations where you get to make a game in one weekend. One of the best ways to get more portfolio pieces and learn more about making games. There's a lot of other game jams running all the time, especially online, but I would recommend going to a physical one first.
